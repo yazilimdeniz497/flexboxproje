@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        header{
+            height: 60px;
+            width: 100%;
+            background-color: #8ecae6;
+             align-items: center;
+        }
+        .navbar{
+            display: flex;
+            flex-wrap: wrap;
+           
+            justify-content: flex-end;
+        }
+        .navbar-list{
+            display: flex;
+     
+          
+
+        }.navbar-list li{
+            list-style: none;
+        }
+        .navbar-list a{
+            color:#023047;
+            text-decoration: none;
+            padding: 20px;
+            font-size: 20px;
+        }.navbar-list a:hover{
+            padding: 15px;
+            background-color: #ffb703;
+        }
+        .container{
+       
+            display: flex;
+             justify-content: space-between;
+       
+           
+        }
+        .card{
+            width: 30%;
+            border-radius: 15px;
+            border: 1px solid black;
+            
+        }
+        img{
+            width: 100%;
+            border-radius: 15px;
+
+        }@media all and (max-width:800px){
+            .container{
+               display: flex;
+                
+            }
+            .card{
+                flex-direction: column;
+                
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <ul class="navbar-list">
+                <li>
+                    <a href="#">Home</a>
+                </li>
+                 <li>
+                    <a href="#">About</a>
+                </li>
+                 <li>
+                    <a href="#">Products</a>
+                </li>
+                 <li>
+                    <a href="#">Contact</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <div class="container">
+        <div class="card">
+            <img src="https://placehold.co/600x400" alt="">
+            <h1>Ürün adi: Lorem, ipsum.</h1>
+            <p>Ürün açiklama: Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatibus velit aliquam illum itaque deleniti ab, ullam porro corrupti impedit, at, nemo excepturi. Ducimus autem, distinctio maxime iste eaque nulla doloremque?</p>
+            <p>Ürün Fiyat: 25TL</p>
+        </div>
+        <div class="card"><img src="https://placehold.co/600x400" alt="">
+            <h1>Ürün adi: Lorem, ipsum.</h1>
+            <p>Ürün açiklama: Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatibus velit aliquam illum itaque deleniti ab, ullam porro corrupti impedit, at, nemo excepturi. Ducimus autem, distinctio maxime iste eaque nulla doloremque?</p>
+            <p>Ürün Fiyat: 25TL</p></div>
+        <div class="card"><img src="https://placehold.co/600x400" alt="">
+            <h1>Ürün adi: Lorem, ipsum.</h1>
+            <p>Ürün açiklama: Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatibus velit aliquam illum itaque deleniti ab, ullam porro corrupti impedit, at, nemo excepturi. Ducimus autem, distinctio maxime iste eaque nulla doloremque?</p>
+            <p>Ürün Fiyat: 25TL</p></div>
+    </div>
+</body>
+</html>
